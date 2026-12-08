@@ -1,0 +1,4 @@
+interface:
+  default_prompt: What's the meaning of 'lit'?
+  display_name: Slang GPT
+  short_description: Modern slang, explained

@@ -1,0 +1,28 @@
+{
+  "interface": {
+    "capabilities": [
+      "skills"
+    ],
+    "category": "Education & Research",
+    "composerIcon": "./assets/gpt-icon.png",
+    "defaultPrompt": [
+      "What's the meaning of 'lit'?",
+      "Can you explain 'FOMO'?",
+      "What's a popular new slang term?"
+    ],
+    "developerName": "left-handedluminary.com",
+    "displayName": "Slang GPT",
+    "logo": "./assets/gpt-icon.png",
+    "longDescription": "Understand Gen Z and Gen Alpha slang, with plain-English meanings, realistic examples, and guidance on where each phrase fits. Get natural rewrites for texts and captions. Say \u201cgo retro\u201d for slang from earlier decades.",
+    "shortDescription": "Modern slang, explained"
+  },
+  "name": "gpt-be2d49e0be554a20ef34815c11076dcf",
+  "version": "0.5.2",
+  "description": "Modern slang, explained",
+  "author": {
+    "name": "left-handedluminary.com",
+    "url": "https://left-handedluminary.com"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
