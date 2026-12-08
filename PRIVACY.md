@@ -4,7 +4,7 @@ This policy describes the public Slang GPT plugin and its project support on Git
 
 ## Using Slang GPT in ChatGPT
 
-Slang GPT ships with instructions and a glossary. The public package has no developer-run server, separate account, analytics integration, or payment processing. It has no integration for sending chat prompts to the developer or storing them in a developer-operated database.
+Slang GPT ships with instructions for explaining slang and rewriting text in ChatGPT. The public package has no developer-run server, separate account, analytics integration, or payment processing. It has no integration for sending chat prompts to the developer or storing them in a developer-operated database.
 
 OpenAI processes prompts, responses, and related service data when you use ChatGPT. Your plan, workspace settings, and data controls affect how OpenAI handles your conversations. Use OpenAI’s privacy resources for requests about ChatGPT conversations or account data.
 

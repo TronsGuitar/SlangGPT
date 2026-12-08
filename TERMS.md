@@ -12,6 +12,6 @@ Use Slang GPT lawfully, respect other people’s privacy and rights, and follow 
 
 ## Source files and availability
 
-Any license included in the repository governs reuse of its source and glossary. The plugin and its glossary might change over time, and access depends on the host platform. These terms preserve any consumer rights you have under applicable law.
+Any license included in the repository governs reuse of its source files. The plugin might change over time, and access depends on the host platform. These terms preserve any consumer rights you have under applicable law.
 
 [Project home](README.md) · [Support](SUPPORT.md) · [Privacy policy](PRIVACY.md)

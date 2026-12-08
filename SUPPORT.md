@@ -1,6 +1,6 @@
 # Slang GPT Support
 
-Brian Alden Bass maintains Slang GPT. Use the **Issues** tab in this GitHub repository to report a problem, suggest a glossary correction, or request a feature.
+Brian Alden Bass maintains Slang GPT. Use the **Issues** tab in this GitHub repository to report a problem, suggest a correction to a slang explanation, or request a feature.
 
 For wording or behavior reports, include the term, a short made-up sentence or a redacted example, and what you expected Slang GPT to explain. For installation problems, include the platform, the error message, and the steps leading up to it. Remove personal details from examples and screenshots.
 
